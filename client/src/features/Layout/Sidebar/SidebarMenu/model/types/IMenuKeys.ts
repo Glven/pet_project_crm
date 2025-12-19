@@ -1,0 +1,1 @@
+export type IMenuKeys = 'main' | 'services' | 'funnel' | 'clients'

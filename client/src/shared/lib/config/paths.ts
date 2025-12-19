@@ -1,0 +1,9 @@
+export const AUTH_PAGE = '/auth';
+export const REGISTRATION_PAGE = '/registration';
+export const VERIFICATION_PAGE = `${REGISTRATION_PAGE}/verify/:token`;
+export const PASSWORD_FORGOT_PAGE = `/forgot_password`;
+export const PASSWORD_RESET_PAGE = '/reset_password/:token';
+export const MAIN_PAGE = '/'
+export const SERVICES_PAGE = '/services'
+export const FUNNEL_PAGE = '/leads'
+export const CLIENTS_PAGE = '/clients'

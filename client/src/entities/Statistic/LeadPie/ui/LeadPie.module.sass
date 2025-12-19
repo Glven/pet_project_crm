@@ -1,0 +1,21 @@
+.wrapper
+  flex-direction: column
+  gap: 20px
+  .pie
+    max-width: 400px
+  .card
+    padding: 20px
+    border-radius: 20px
+    background: var(--c-dark)
+    color: var(--c-light)
+    font-size: 18px
+    font-weight: 500
+    transition: all 0.3s ease
+    cursor: default
+    &__title
+      span
+        color: var(--c-primary)
+    &:hover
+      transform: scale(1.02)
+      box-shadow: 0 0 5px var(--c-primary), 0 0 15px var(--c-primary)
+
